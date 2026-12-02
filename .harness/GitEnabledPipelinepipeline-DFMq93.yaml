@@ -1,5 +1,5 @@
 pipeline:
-    name: TestAccResourcePipeline_hRZE_L
+    name: TestAccResourcePipeline_hRZE_L_updated
     identifier: TestAccResourcePipeline_hRZE_L   
     allowStageExecutions: false
     projectIdentifier: TestAccResourcePipeline_hRZE_L
